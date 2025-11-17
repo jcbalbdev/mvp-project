@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+/* ===== Scrollbar Dark Premium ===== */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1d24;       /* track */
+  border-left: 1px solid #2a2d33;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3a3d45;       /* thumb default */
+  border-radius: 8px;
+  border: 2px solid #1a1d24; /* creates padded effect */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0ae98a;       /* neon hover */
+}
+
+/* Firefox */
+* {
+  
+  scrollbar-color: #3a3d45 #13161c;
+}
